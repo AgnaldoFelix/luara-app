@@ -19,7 +19,7 @@ export const site = {
   tagline: "Amamentação com acolhimento, informação e cuidado.",
 
   whatsappNumber: "5579981413894",
-  whatsappMessage: "Olá, Luara! Vim pelo seu Instagram e gostaria de conversar sobre amamentação.",
+  whatsappMessage: "Olá, Luara! Vim pelo seu Instagram e gostaria de conhecer um pouco mais sobre o seu trabalho.",
   instagramUrl: "https://www.instagram.com/luara.amamentacao/",
 
   hero: {
